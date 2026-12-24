@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="VectorForge22 — build across disciplines" width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./profile-banner-still.webp" />
+    <img src="./profile-banner.svg" alt="VectorForge9001 — Build across disciplines. A cockpit journey past five planets and a black hole." width="100%" />
+  </picture>
 </div>
 
 ---
@@ -45,13 +48,13 @@ Currently exploring and building:
    - Embedded systems
    - IoT, Electronics and maker projects
 
-### 📚 [My Book List](https://github.com/jbgithub22/my-book-list/tree/main)
+### 📚 [My Book List](https://github.com/vectorforge9001/my-book-list/tree/main)
 
-### ✨ [Support My Work](https://github.com/vectorforge22/support)
+### ✨ [Support My Work](https://github.com/vectorforge9001/support)
 
 ---
 
-[![Top Langs](https://github-readme-stats-five-gules-60.vercel.app/api/top-langs/?username=vectorforge22&layout=compact&hide=jupyter%20notebook,html,css,tex,powershell&theme=dracula)](https://github.com/anuraghazra/github-readme-stats) \
+[![Top Langs](https://github-readme-stats-five-gules-60.vercel.app/api/top-langs/?username=vectorforge9001&layout=compact&hide=jupyter%20notebook,html,css,tex,powershell&theme=dracula)](https://github.com/anuraghazra/github-readme-stats) \
 <sup>*excludes Jupyter Notebooks, HTML, CSS, Powershell and TeX.</sup>
 
 <!--
@@ -67,7 +70,7 @@ Currently exploring and building:
 - Ender 3 Pro 3D Printer (Modded)
 
 
-**jbgithub22/jbgithub22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**vectorforge9001/vectorforge9001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
